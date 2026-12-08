@@ -1,0 +1,62 @@
+:root {
+  /* Primary dark palette */
+  --ap-obsidian: #111214;
+  --ap-elevated-dark: #1B1C20;
+  --ap-graphite: #28292E;
+  --ap-dark-border: #34363C;
+  --ap-text-light: #F4F3EF;
+  --ap-text-light-muted: #AEAFB5;
+
+  /* Primary light palette */
+  --ap-porcelain: #F4F3EF;
+  --ap-white: #FFFFFF;
+  --ap-soft-stone: #E9E8E4;
+  --ap-ink: #17181B;
+  --ap-ink-muted: #62646C;
+  --ap-light-border: #D9D9D5;
+
+  /* Signature accent */
+  --ap-iris: #8984D8;
+  --ap-iris-dark: #514AA6;
+
+  /* Semantic status (used strictly for real status) */
+  --ap-status-success: #2F7A5B;
+  --ap-status-warning: #B7791F;
+  --ap-status-danger: #B83B3B;
+  --ap-status-info: #514AA6;
+
+  /* Typography */
+  --font-editorial: 'Lora', Georgia, 'Times New Roman', serif;
+  --font-ui: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-tech: 'Space Grotesk', system-ui, sans-serif;
+
+  /* Motion & easing tokens */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
+  /* Theme-adaptive surface variables (defaults to porcelain light workspace) */
+  --surface-bg: var(--ap-porcelain);
+  --surface-card: var(--ap-white);
+  --surface-subtle: var(--ap-soft-stone);
+  --surface-border: var(--ap-light-border);
+  --surface-ink: var(--ap-ink);
+  --surface-ink-muted: var(--ap-ink-muted);
+  --surface-accent: var(--ap-iris-dark);
+  --status-success-text: #236449;
+  --status-warning-text: #895209;
+  --status-danger-text: #A62F32;
+}
+
+[data-theme='dark'] {
+  --surface-bg: var(--ap-obsidian);
+  --surface-card: var(--ap-elevated-dark);
+  --surface-subtle: var(--ap-graphite);
+  --surface-border: var(--ap-dark-border);
+  --surface-ink: var(--ap-text-light);
+  --surface-ink-muted: var(--ap-text-light-muted);
+  --surface-accent: #ACA7F2;
+  --status-success-text: #89D8B2;
+  --status-warning-text: #F9BF78;
+  --status-danger-text: #FFA09D;
+}

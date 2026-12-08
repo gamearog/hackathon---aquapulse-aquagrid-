@@ -1,0 +1,32 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "aquapulse",
+  "compatibility_date": "2026-12-08",
+  "main": "./worker/index.mjs",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": [
+      "/api/*"
+    ]
+  },
+  "ratelimits": [
+    {
+      "name": "COPILOT_LIMIT",
+      "namespace_id": "181208",
+      "simple": {
+        "limit": 6,
+        "period": 60
+      }
+    },
+    {
+      "name": "COPILOT_PUBLIC_LIMIT",
+      "namespace_id": "181209",
+      "simple": {
+        "limit": 35,
+        "period": 60
+      }
+    }
+  ]
+}

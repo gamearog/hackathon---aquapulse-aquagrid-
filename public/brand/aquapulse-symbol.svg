@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="AquaPulse symbol">
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#121519" stroke="#363D45" stroke-width="1.5" />
+  <path
+    d="M32 12C24 22 17 30 17 39a15 15 0 0 0 30 0c0-9-7-17-15-27Z"
+    stroke="#F4F3EF"
+    stroke-width="2.6"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M19.5 39.5h7.2l3.8-7 4 9.5 2.7-2.5h7.3"
+    stroke="#FF8547"
+    stroke-width="2.8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="44.5" cy="39.5" r="2.2" fill="#FF8547" />
+</svg>
